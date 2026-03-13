@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Citizen Guide app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> Guide for senior citizen</h1><br>
+<input type="text" id="searchInput" placeholder="what are you looking for?"></input>
+<br><br>
+
+<div class ="buttons" id = "guide-content"> 
+    <button onclick="showGuide('upi')"> How to use UPI</button><br>
+    <button onclick="showGuide('whatsapp')"> How to use whatsapp</button><br>
+    <button onclick="showGuide('booking')"> How to book tickets </button><br>
+    <button onclick="showGuide('scam')"> Avoid scams</button><br>
+</div>
+<button onclick="darkMode()" id ="btn">Toggle dark mode</button>
+<button onclick="textToSpeech()" id ="btn"> Text to Speech</button>
+
+<footer>
+     <div id="div" class="guide-box">
+   <p> Please select a topic to see step by step instructions</p>
+ </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
